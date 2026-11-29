@@ -98,7 +98,7 @@ Week 4
    * Day 1
       * Topic: Selection
       * Reading: Ch 6.2
-      * Due: WA3
+      * Due: WA3 (reminder: you are required to have submitted at least one WA by this point)
    * Day 2
       * Topic: Selection
       * Reading: Ch 6.3
@@ -243,7 +243,7 @@ Week 10
 
 Finals week
    * Day 1 (Monday)
-      * Due: WA10
+      * Due: WA10, BIO330 Brag Sheet
 
 <!-- 
 * [Pembrey. (2006). *Nature*](https://doi.org/10.1038/sj.ejhg.5201538) 
@@ -331,11 +331,13 @@ If you end the quarter with at least 2 tokens your final letter grade will recei
 
 *Description*
 
-Each Friday, Dr Williamson will post a question on the Weekly Analyses (WA) page on moodle. You will submit a response to one WA question by Tuesday at class time on Gradescope. Each week you can submit one WA (unless otherwise noted), you can always attempt any previously posted WA (unless specific time limits are specified in the WA prompt).
+Each Friday, Dr Williamson will post one or more questions on the Weekly Analyses (WA) page on moodle. You will submit a response to one WA question by Tuesday at class time on Gradescope. Each week you can submit one WA (unless otherwise noted), you can always attempt any previously posted WA (unless specific time limits are specified in the WA prompt).
 
 I will return your submission to you ASAP. The question will almost certainly require outside reading or information acquisition; it will definitely require you to practice thinking in the higher levels of Bloom's taxonomy. Submissions will be scored as per the attached guidelines, using a specifications grading approach. See me in office for clarification of scores or comments. You should indicate how long you spent working on the WA in your submission. All WAs must be submitted using the Overleaf Template found on moodle. 
 
 Submissions must be written using the provided Overleaf project template.
+
+You are required to submit at least one WA attempt in the first 3 opportunities. Failing to do so will lead to a -1 WA penalty when your grade is calculated (e.g. you will need to submmit an extra one after break).
 
 *Grading*
 
@@ -496,8 +498,8 @@ If you choose to use any sort of AI tool as part of an assignment (which can nev
 
 >   When you have used AI, you also need to include a citation that summarizes your AI use at the top of your transcript. The citation should follow these formatting guidelines:
 <br>
-   AI: <AI tool name> version:<version number>. (Accessed: <Date accessed>) Prompts: <total number of prompts>
-   “<Your full initial prompt to the tool>.”
+   AI: \<AI tool name\> version:\<version number\>. (Accessed: \<Date accessed\>) Prompts: \<total number of prompts\>
+   “\<Your full initial prompt to the tool\>.”
 <br>
    Replace the text between the brackets <> with the appropriate information about your AI use. The number of prompts should be the total number of messages you personally sent to the AI, including your initial prompt and all follow-up prompts, questions, requests, and revisions. You only need to include the full text of your initial prompt in the citation.
 <br>
@@ -508,7 +510,7 @@ If you choose to use any sort of AI tool as part of an assignment (which can nev
    When generating the LaTeX transcript, escape LaTeX-special characters as necessary so that the resulting code compiles when inserted into the assignment. Preserve the original content of the conversation while doing so. If the transcript is too long to produce in one response, provide it in multiple consecutive LaTeX blocks without omitting or summarizing any portion of the conversation. Add a newpage command before the citation so that all this generated content will start on a separate page when it is copy-pasted by the student.
 
 
-Sometimes your AI tool may include this prompt in the output, and sometimes it may not, don’t worry about that either way. Looking at the generated LaTeX is also a good way to practice your understanding of LaTeX!
+Sometimes your AI tool may include this prompt in the output, and sometimes it may not, don’t worry about that either way. Looking at the generated LaTeX is also a good way to practice your understanding of LaTeX! This prompt is also included on Moodle, so you can copy it from there.
 
 <h4>Concerns or Feedback</h4>
 
