@@ -28,9 +28,7 @@ The textbook readings below are optional, but will help clarify and frame topics
 
 Here are the times and rooms for each day of the week:
 
-Day 1 - Tuesday 1-2pm, J205
-Day 2 - Wednesday 1-2pm, J204
-Day 3 - Friday 1-3pm, O103
+	MT/3:00/B106; R/2:00-3:50/B106
 
 Week 1
    * Day 1
@@ -132,14 +130,15 @@ Week 5
    
 Week 6
    * Day 1
+      * Holiday, no class
+   * Day 2
       * Topic: Sexual selection
       * Reading: In the Light of Evolution - Sex, Society, and Peacock Tails. Zuk & Orr. 
       * Due: WA5
-   * Day 2
+   * Day 3
       * Topic: Sexual selection
       * Reading: Ch 11.1-11.3
       * Due: Hypothesis comments, [Gallup et al. (2003). *Evolution and Human Behavior*](https://doi.org/10.1016/S1090-5138(03)00016-3)
-   * Day 3
       * Topic: Evolution of sex chromosomes - Lab 6
       * Reading: [Kuijper et. al. (2012). *AREES*](https://doi.org/10.1146/annurev-ecolsys-110411-160245)
       * Due: Lab 5
@@ -201,11 +200,11 @@ Week 8
    
   
 Week 9
-   * Day 0 - Monday (1pm, B111)
-      * This is a guest speaker, attendance is required. I'm canceling a class in week 10 to make up for this extra hour of your attention (sorry for this, but its the only way to not throw off the reading schedule).
-      * Topic: Guest Speaker - [PhD Candidate Miles Roberts](https://milesroberts-123.github.io/)
-      * Note that class may be in a different room, this talk will be open to campus.
-      * Reading: [Pick one article from Dr. Sharps publications list](https://scholar.google.com/citations?user=OvPsJMQAAAAJ&hl=en&oi=ao)) Come ready to ask questions about it and see connections to their ongoing research.
+   * Day 0 - (time and day TBD)
+      * This is a guest speaker, attendance is required. I'm canceling an hour of class in week 10 to make up for this extra hour of your attention (sorry for this, but its the only way to not throw off the reading schedule).
+      * Topic: Guest Speaker - [Dr. Tom Braukmann](https://www.publichealthontario.ca/en/About/Research/Our-Researchers/Tom-Braukmann)
+      * Note that class will be in a different room, this talk will be open to campus.
+      * Reading: [Pick one article from Dr. Braukmann's publications list](https://scholar.google.com/citations?user=Ml68z4AAAAAJ&hl=en)) Come ready to ask questions about it and see connections to their ongoing research.
    * Day 1
       * Topic: Speciation
       * Reading: Ch 16.1-16.2
@@ -324,7 +323,7 @@ Other assigned readings provided on moodle will be assumed knowledge for our dis
 
 Each student begins the quarter with <u>two tokens</u>, these are a second chance opportunity. They can be used on any assignment, submission, or activity throughout the quarter. If you are using a token you are expected to inform me within 2 days of the associated assessment item's normal due date (unless otherwise specified). 
 
-You will have several opportunities to gain tokens throughout the quarter. These might be grant for excellent participation, very good performance, or particularly insightful discussion. Robert will inform you of some opportunities to explicitly gain these tokens, but may grant them unannounced. Every interaction and submission should be considered an opportunity to use and gain tokens. A few good ways to earn tokens: send Robert and the class articles relevant to course topics that spark discussion, go above and beyond on analyses for Lab assignments, assist your peers in constructive ways and then have the peer inform the instructor of they ways you helped them learn!
+You will have several opportunities to gain tokens throughout the quarter. These might be grant for excellent participation, very good performance, or particularly insightful discussion. Dr Williamson will inform you of some opportunities to explicitly gain these tokens, but may grant them unannounced. Every interaction and submission should be considered an opportunity to use and gain tokens. A few good ways to earn tokens: send Dr Williamson and the class articles relevant to course topics that spark discussion, go above and beyond on analyses for Lab assignments, assist your peers in constructive ways and then have the peer inform the instructor of they ways you helped them learn!
 
 If you end the quarter with at least 2 tokens your final letter grade will receive a half letter-grade boost. 
 
@@ -332,7 +331,9 @@ If you end the quarter with at least 2 tokens your final letter grade will recei
 
 *Description*
 
-Each Friday, you will receive by email a question relating to course material. You will submit a response to this question by Tuesday at class time on Gradescope. I will return your submission to you ASAP. The question will almost certainly require outside reading or information acquisition; it will definitely require you to practice thinking in the higher levels of Bloom's taxonomy. Submissions will be scored as per the attached guidelines, using a specifications grading approach. See me in office for clarification of scores or comments. You should indicate how long you spent working on the WA in your submission. All WAs must be submitted using the Overleaf Template found on moodle. 
+Each Friday, Dr Williamson will post a question on the Weekly Analyses (WA) page on moodle. You will submit a response to one WA question by Tuesday at class time on Gradescope. Each week you can submit one WA (unless otherwise noted), you can always attempt any previously posted WA (unless specific time limits are specified in the WA prompt).
+
+I will return your submission to you ASAP. The question will almost certainly require outside reading or information acquisition; it will definitely require you to practice thinking in the higher levels of Bloom's taxonomy. Submissions will be scored as per the attached guidelines, using a specifications grading approach. See me in office for clarification of scores or comments. You should indicate how long you spent working on the WA in your submission. All WAs must be submitted using the Overleaf Template found on moodle. 
 
 Submissions must be written using the provided Overleaf project template.
 
@@ -342,17 +343,17 @@ The weekly analysis submissions will be scored using an approach called specific
 
 *Grading scale*
 
-* Eight passing submissions          50%
+These percentages refer to the total number of percentage points of the overall course grade you will recieve for the WA category (max 30%)
 
-* Seven passing submissions          44%
+* 6 passing submissions           30%
 
-* Six passing submissions            37%
+* 5 passing submissions           25%
 
-* Five passing submissions           31%
+* 4 passing submissions           20%
 
-* Four passing submissions           25%
+* 3 passing submissions           15%
 
-* Three or fewer passing submissions   0%
+* 2 or fewer passing submissions   0%
 
 
  *Specifications for a passing submission*
@@ -385,7 +386,7 @@ These assignments will largely use the [SLiM simulation framework](https://messe
 
 <h5>Hypothesis Comments</h5>
 
-To practice discussing science and interpreting papers some of the required readings will be annotated collaboratively on moodle using the Hypothesis system. These comments are due day 2 of class each week at least 2 hours before class time. Moodle has links to the instructions for the hypothesis system for more detail. 
+To practice discussing science and interpreting papers some of the required readings will be annotated collaboratively on moodle using the Hypothesis system. These comments are **due by 10pm the day before day 2** of class each week (e.g. Monday nights). Moodle has links to the instructions for the hypothesis system for more detail. 
 
 You are required to make at least 2 annotations on each article, and comment on at least one annotation made by someone else. 
 
@@ -407,7 +408,7 @@ You are expected to participate in discussions, activities, and some group work 
 
 "As part of this course you've had to find, read, and understand many scientific sources. Explain how you approach to this process has changed during your time as a student. Give specific examples to demonstrate how you have grown as a researcher and what new learning strategies you have developed. Your response should explain at least two learning strategies you have developed or refined. Give at least one example of how you have used each of these strategies during assignments for BIO330."
 
-This assignment will be graded using the WA specifications outlined below, submit it using the WA template.
+This assignment will be graded using the WA specifications outlined above, submit it using the WA template to Gradescope.
 
 <!-- replaced with hypothesis comments
 <h5>Evolution Minute</h5>
@@ -465,8 +466,6 @@ Weekly analyses 30%
 
 Lab assignments 20%
 
-The grades on moodle do not necessarily reflect your actual grade. You can use the provided "What's my grade?" excel sheet on moodle to estimate your grade.
-
 <h2>Course Administrative Info</h2>
 
 <h4>Formatting guidelines</h4>
@@ -485,12 +484,31 @@ Any kind of plagiarism or cheating will result in a severe penalty in the course
 Most importantly, any actions that reduce your ability or your opportunity to learn can be considered academic misconduct. Make sure you learn!
 
 <h4>Use of AI</h4>
-It is expected that any work submitted for assessment represents the intellectual work of the individual(s) submitting the work. Any attempt to pass off the intellectual work of another (including the work generated by Large Language Models, LLMs, like ChatGPT) as their own or without proper attribution is an example of academic misconduct and is subject to the penalties described in the Rose-Hulman Academic Rules and Procedures and Student Handbook documents. However, I believe that LLMs and other AI tools will become standard aids in most fields in our near future. So, I will not ban the use of these tools in this class. Before you use these tools you need to ask yourself:
+*Note: If you took BIO399 with me last quarter, this is updated. Make sure you use the new prompt.*
 
-  1.	Is my use ethical? (e.g. Am I using the tool appropriately? Is [the amount of energy that will be consumed by this query reasonable](https://www.washington.edu/news/2023/07/27/how-much-energy-does-chatgpt-use/)? Am I harming others through my use? Am I harming the field of biology?)
-  2.	Is my use harming my own intellectual growth? (“The one who does the work, does the learning.” should be your mantra)
+If you choose to use any sort of AI tool as part of an assignment (which can never ever include the writing), you must attach your inputs (prompts) and the resulting outputs (responses) to your submission. This serves a few purposes. 
 
-If you use any LLM or any other AI as part of an assignment, I require you to attach the resulting inputs and outputs from the use to your assignments. This serves a few purposes. 1) I can see how you are using it, to make sure you aren’t missing something important in what you are supposed to be doing. 2) You are more protected from claims of academic dishonesty. 3) I can verify that the tool is not lying to you. 4) We can learn how to better use these tools together. If I discover that you have used an LLM without attribution you will receive a grade penalty appropriate to the severity of the use and I will submit a notice of academic dishonesty to the Dean of Faculty and Dean of Students, per the guidelines in the student handbook. Particularly ingenuitive and appropriate uses of AI in this class can earn you tokens, if they meet the guidelines above. 
+1.	I can see how you are using the tool to make sure you aren’t missing something important in the learning objectives of the assignment.
+2.	You are better protected from claims of academic dishonesty.
+3.	I can verify that the tool is not hallucinating. 
+4.	We can better understand how to use these tools together.
+
+```
+When you have used AI, you also need to include a citation that summarizes your AI use at the top of your transcript. The citation should follow these formatting guidelines:
+
+AI: <AI tool name> version:<version number>. (Accessed: <Date accessed>) Prompts: <total number of prompts>
+“<Your full initial prompt to the tool>.”
+
+Replace the text between the brackets <> with the appropriate information about your AI use. The number of prompts should be the total number of messages you personally sent to the AI, including your initial prompt and all follow-up prompts, questions, requests, and revisions. You only need to include the full text of your initial prompt in the citation.
+
+This citation will be followed by a complete transcript of the conversation. The transcript must reproduce every prompt you gave the AI and every response you received from it, in chronological order. Do not summarize, omit, paraphrase, or otherwise alter any portion of the conversation, except when allowed by the description below. Each prompt should be formatted as a LaTeX \section{} with the response following, parts of the response can be formatted as \subsection{} and lower elements, if it helps. Any figures, interactive tools, or other non-text elements created by the AI can be briefly described in the transcript rather being included.
+
+Luckily for you, we are using LaTeX for most of our assignments, and AI tools make it easy to generate a LaTeX transcript that you can attach to the bottom of any file. Simply type this prompt (everything in the box) into any conversation with an AI tool, and it will produce a block of LaTeX code that you can copy and paste into the end of any assignment template, after the bibliography but before the \end{document} command.
+
+When generating the LaTeX transcript, escape LaTeX-special characters as necessary so that the resulting code compiles when inserted into the assignment. Preserve the original content of the conversation while doing so. If the transcript is too long to produce in one response, provide it in multiple consecutive LaTeX blocks without omitting or summarizing any portion of the conversation. Add a newpage command before the citation so that all this generated content will start on a separate page when it is copy-pasted by the student.
+```
+
+Sometimes your AI tool may include this prompt in the output, and sometimes it may not, don’t worry about that either way. Looking at the generated LaTeX is also a good way to practice your understanding of LaTeX!
 
 <h4>Concerns or Feedback</h4>
 
