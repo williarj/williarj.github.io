@@ -493,20 +493,20 @@ If you choose to use any sort of AI tool as part of an assignment (which can nev
 3.	I can verify that the tool is not hallucinating. 
 4.	We can better understand how to use these tools together.
 
-```
-When you have used AI, you also need to include a citation that summarizes your AI use at the top of your transcript. The citation should follow these formatting guidelines:
 
-AI: <AI tool name> version:<version number>. (Accessed: <Date accessed>) Prompts: <total number of prompts>
-“<Your full initial prompt to the tool>.”
+>   When you have used AI, you also need to include a citation that summarizes your AI use at the top of your transcript. The citation should follow these formatting guidelines:
+<br>
+   AI: <AI tool name> version:<version number>. (Accessed: <Date accessed>) Prompts: <total number of prompts>
+   “<Your full initial prompt to the tool>.”
+<br>
+   Replace the text between the brackets <> with the appropriate information about your AI use. The number of prompts should be the total number of messages you personally sent to the AI, including your initial prompt and all follow-up prompts, questions, requests, and revisions. You only need to include the full text of your initial prompt in the citation.
+<br>
+   This citation will be followed by a complete transcript of the conversation. The transcript must reproduce every prompt you gave the AI and every response you received from it, in chronological order. Do not summarize, omit, paraphrase, or otherwise alter any portion of the conversation, except when allowed by the description below. Each prompt should be formatted as a LaTeX \section{} with the response following, parts of the response can be formatted as \subsection{} and lower elements, if it helps. Any figures, interactive tools, or other non-text elements created by the AI can be briefly described in the transcript rather being included.
+<br>
+   Luckily for you, we are using LaTeX for most of our assignments, and AI tools make it easy to generate a LaTeX transcript that you can attach to the bottom of any file. Simply type this prompt (everything in the box) into any conversation with an AI tool, and it will produce a block of LaTeX code that you can copy and paste into the end of any assignment template, after the bibliography but before the \end{document} command.
+<br>
+   When generating the LaTeX transcript, escape LaTeX-special characters as necessary so that the resulting code compiles when inserted into the assignment. Preserve the original content of the conversation while doing so. If the transcript is too long to produce in one response, provide it in multiple consecutive LaTeX blocks without omitting or summarizing any portion of the conversation. Add a newpage command before the citation so that all this generated content will start on a separate page when it is copy-pasted by the student.
 
-Replace the text between the brackets <> with the appropriate information about your AI use. The number of prompts should be the total number of messages you personally sent to the AI, including your initial prompt and all follow-up prompts, questions, requests, and revisions. You only need to include the full text of your initial prompt in the citation.
-
-This citation will be followed by a complete transcript of the conversation. The transcript must reproduce every prompt you gave the AI and every response you received from it, in chronological order. Do not summarize, omit, paraphrase, or otherwise alter any portion of the conversation, except when allowed by the description below. Each prompt should be formatted as a LaTeX \section{} with the response following, parts of the response can be formatted as \subsection{} and lower elements, if it helps. Any figures, interactive tools, or other non-text elements created by the AI can be briefly described in the transcript rather being included.
-
-Luckily for you, we are using LaTeX for most of our assignments, and AI tools make it easy to generate a LaTeX transcript that you can attach to the bottom of any file. Simply type this prompt (everything in the box) into any conversation with an AI tool, and it will produce a block of LaTeX code that you can copy and paste into the end of any assignment template, after the bibliography but before the \end{document} command.
-
-When generating the LaTeX transcript, escape LaTeX-special characters as necessary so that the resulting code compiles when inserted into the assignment. Preserve the original content of the conversation while doing so. If the transcript is too long to produce in one response, provide it in multiple consecutive LaTeX blocks without omitting or summarizing any portion of the conversation. Add a newpage command before the citation so that all this generated content will start on a separate page when it is copy-pasted by the student.
-```
 
 Sometimes your AI tool may include this prompt in the output, and sometimes it may not, don’t worry about that either way. Looking at the generated LaTeX is also a good way to practice your understanding of LaTeX!
 
